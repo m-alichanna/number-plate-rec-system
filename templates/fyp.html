@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FYP Developers - AI Vehicle Number Plate Detection</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        
+        .navbar {
+            background-color: #1a1a2e;
+            overflow: hidden;
+            padding: 10px 20px;
+        }
+        
+        .navbar a {
+            float: left;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        
+        .navbar a:hover {
+            background-color: #162447;
+            color: #00a8cc;
+            border-radius: 5px;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #162447;
+            color: #fff;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        
+        .header p {
+            margin-top: 10px;
+            font-size: 1.2em;
+            color: #f0f0f0;
+        }
+        
+        .content {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .developers {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        .card {
+            background-color: #fefefe;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            flex: 1 1 300px;
+            max-width: 400px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card h2 {
+            margin-top: 10px;
+            font-size: 1.5em;
+            color: #162447;
+        }
+        
+        .card p {
+            font-size: 1em;
+            color: #555;
+            margin: 5px 0;
+        }
+        
+        .card .reg {
+            font-weight: 600;
+            color: #00a8cc;
+        }
+        
+        .project-info {
+            margin-top: 30px;
+            line-height: 1.6;
+            font-size: 1em;
+        }
+        
+        @media (max-width: 768px) {
+            .developers {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="/index">Home</a>
+        <a href="/description">Description</a>
+        <a href="/fyp">FYP Developers</a>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>FYP Developers</h1>
+        <p>AI Powered Vehicle Number Plate Detection & Logging System</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <div class="developers">
+            <!-- Developer Card 1 -->
+            <div class="card">
+                <h2>Abdullah Tahir</h2>
+                <p class="reg">Reg No: COSC221101083</p>
+                <p>Department of Computer Science</p>
+                <p>Khwaja Fareed University of Engineering & Information Technology</p>
+            </div>
+
+            <!-- Developer Card 2 -->
+            <div class="card">
+                <h2>Saqlain Javaid</h2>
+                <p class="reg">Reg No: COSC221101055</p>
+                <p>Department of Computer Science</p>
+                <p>Khwaja Fareed University of Engineering & Information Technology</p>
+            </div>
+
+
+        </div>
+
+        <!-- Project Overview -->
+        <div class="project-info">
+            <h2>Project Overview</h2>
+            <p>
+                This project presents an AI-powered Vehicle Number Plate Detection and Logging System that integrates YOLOv8 for real-time vehicle plate detection, EasyOCR for text recognition, and a dashboard for automated logging and analytics. The system aims to enhance
+                traffic management, law enforcement monitoring, and smart city automation by providing accurate and efficient vehicle identification and alerting mechanisms.
+            </p>
+            <p>
+                Key Features:
+            </p>
+            <ul>
+                <li>Real-time license plate detection using YOLOv8.</li>
+                <li>Accurate text recognition via OCR technology.</li>
+                <li>Automated data logging and dashboard visualization.</li>
+                <li>Alerts for blacklisted or suspicious vehicles.</li>
+                <li>Offline mode with data synchronization.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>
